@@ -1,0 +1,6 @@
+{
+  "name": "PlotScope",
+  "description": "Interactive Indian real estate plot explorer with live Google Maps pins, pricing, dimensions, availability, and DTCP, RERA, and Patta legal documentation verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
